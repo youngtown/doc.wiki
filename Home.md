@@ -1,1 +1,1 @@
-Welcome to the doc wiki!
+[资料](https://github.com/youngtown/doc/wiki/%E8%B5%84%E6%96%99)
