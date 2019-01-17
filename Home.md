@@ -2,3 +2,6 @@
 
 如何选择开源协议
 https://www.oschina.net/news/74999/how-to-choose-a-license
+
+YDOC,可研究之
+https://www.oschina.net/news/74999/how-to-choose-a-license
