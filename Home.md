@@ -3,5 +3,5 @@
 如何选择开源协议
 https://www.oschina.net/news/74999/how-to-choose-a-license
 
-YDOC,可研究之
+YDOC,去哪前端写的一个鬼东西,残次品
 https://www.oschina.net/news/74999/how-to-choose-a-license
